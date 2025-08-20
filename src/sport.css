@@ -1,0 +1,553 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+
+body {
+  background-color:  #ebeef1;
+  color: rgba(0, 0, 0, 0.747);
+  font-size: 25px;
+  overflow-x: hidden;
+  transition: ease all 1s;
+}
+
+.dark-mode {
+  transition: ease all 1s;
+  background-color: rgba(0, 0, 0, 0.747);
+  color:  #ebeef1;
+}
+.fit{
+    position: absolute;
+    margin-top: -10px;
+    margin-left: 36px;
+}
+.link1{
+    margin-top: 10px;
+    
+}
+.link1 a{
+  padding: 12px;
+}
+.link1 a:hover{
+  font-size: 20px;
+  transition: 1s all;
+}
+.current{
+  color: orange;
+}
+.tt{
+  margin-left: 10px;
+}
+ body{
+  overflow-x: hidden;
+ }
+/* loop horizontal movement animation */
+
+.scroll-container{
+  overflow: hidden;
+  width: 100%;
+}
+/* span{
+  font-size: 12px;
+} */
+
+.scroll-content{
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 30s linear infinite;
+}
+@keyframes marquee {
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+
+
+@media screen and (max-width: 640px){
+.all{
+  margin-left: 35px;
+}
+  
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: -17;
+  right: 205px;
+  font-size: 50px;
+}
+#section_1 i{
+  margin-left: -19px;
+  margin-top: 2px;
+}
+  .imgg{
+    position: absolute;
+    margin-left: 80px;
+    margin-top: 20px;
+  }
+  .img2{
+    margin-left: -10px;
+    margin-top: 60px;
+  }
+  .img3{
+    margin-left: 250px;
+    margin-top: 170px;
+    z-index: 10;
+    position: absolute;
+  }
+  .img4{
+    margin-left: 140px;
+    margin-top: 226px;
+    z-index: 10;
+    position: absolute;
+  }
+  .bu1{
+    margin-left: 50px;
+    margin-top: 10px;
+  }
+  .bu2{
+    margin-left: 50px;
+    margin-top: 7px;
+    
+  }
+  .closebt{
+    margin-right: 20px;
+    margin-top: 10px;
+  }
+ 
+  .bua1:hover, .bua2:hover{
+    transition: all 1s ease;
+   width: 350px;
+  }
+  #section_3{
+    margin-top: 40px;
+  }
+  .t2{
+    margin-left: 20px;
+  }
+  .t3{
+    margin-left: 20px;
+  }
+  .imgk{
+    margin-left: 130px;
+    margin-top: 20px;
+  }
+  .bub2{
+    margin-top: 20px;
+  }
+
+  /* todays work */
+  .gloves{
+    margin-top: -70px;
+    margin-left: 100px;
+  }
+  .heady{
+    margin-top: -50px;
+    margin-left: 180px;
+  }
+  #section_5{
+    display: flex;
+    justify-content: center;
+  }
+  #section_5 .gym{
+    margin-top: 140px;
+    margin-left: -30px;
+
+  }
+  #section_5 h1{
+    margin-top: 270px;
+  }
+  #section_6{
+    margin-top: 270px;
+  }
+  #section_6 ul{
+    margin-left: 20px;
+  }
+  #section_6 h1{
+    margin-left: 10px;
+  }
+  #section_6 ol{
+    margin-left: 70px;
+  }
+  ol i{
+    margin-left: -50px;
+    width: 10px;
+  }
+}
+@media screen and (width >= 48rem){
+
+  /* #section_3{
+    width: 100%;
+  }
+  #section_6{
+    width: 100%;
+  } */
+  #section_1 i{
+    margin-left: -19px;
+    margin-top: 2px;
+  }
+ 
+  .bu1{
+    display: flex;
+    justify-content: center;
+    margin-left: 150px;
+    margin-top: 10px;
+  }
+  .bu2{
+    margin-left: 150px;
+    margin-top: 7px;
+    
+  }
+  .all{
+    margin-left: 35px;
+  }
+  .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+  left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+   
+  .sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+  }
+  .sidenav a:hover {
+    color: #f1f1f1;
+  }
+  
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    font-size: 36px;
+    margin-left: 500px;
+  }
+  .fit{
+    position: absolute;
+    margin-top: -30px;
+    margin-left: 76px;
+}
+.tt{
+  margin-left: 16px;
+}
+ 
+.tv{
+  margin-left: 16px;
+  margin-top: -20px;
+}
+.trc{
+  margin-left: 16px;
+  margin-top: -20px;
+}
+.imgg{
+  position: absolute;
+  margin-left: 150px;
+  margin-top: 20px;
+}
+  .img2{
+    margin-left: 40px;
+    margin-top: 60px;
+  }
+  .img3{
+    margin-left: 250px;
+    margin-top: -20px;
+    z-index: 10;
+    position: absolute;
+  }
+  .img4{
+    margin-left: 170px;
+    margin-top: 276px;
+    z-index: 10;
+    position: absolute;
+  }
+  #section_3{
+    margin-top: 140px;
+  }
+  .t3{
+    margin-left: 20px;
+  }
+  .t2{
+    margin-left: 20px;
+    margin-top: 60px;
+  }
+  
+  .bub2{
+    margin-top: 20px;
+  }
+    /* todays work */
+    .imgk{
+      margin-left: 300px;
+      margin-top: -10px;
+    }
+    .gloves{
+      margin-top: -170px;
+      margin-left: 500px;
+    }
+    .heady{
+      margin-top: -250px;
+      margin-left: 280px;
+    }
+    #section_5{
+      display: flex;
+      justify-content: center;
+    }
+    #section_5 .gym{
+      margin-top: 190px;
+      margin-left: -80px;
+  
+    }
+    #section_5 h1{
+      margin-top: 340px;
+    }
+    #section_6{
+      margin-top: 130px;
+    }
+    #section_6 ul{
+      margin-left: 20px;
+    }
+    #section_6 h1{
+      margin-left: 10px;
+    }
+    #section_6 ol{
+      margin-left: 70px;
+    }
+    ol i{
+      margin-left: -50px;
+      width: 10px;
+    }
+}
+
+@media screen and (width >= 64rem) {
+  /* #section_3{
+    width: 100%;
+  }
+  #section_6{
+    width: 100%;
+  } */
+  #section_1 i{
+    margin-left: -19px;
+    margin-top: 2px;
+  }
+
+  .bu1{
+    margin-left: 100px;
+    margin-top: 10px;
+  }
+  .bu2{
+    margin-left: 100px;
+    margin-top: 7px;
+    
+  }
+  .bua2{
+    margin-left: 300px;
+    position: absolute;
+    margin-top: -77px;
+  }
+  .image1{
+    float: right;
+    margin-right: 200px;
+    margin-top: -200px;
+  }
+  .tt{
+    margin-top: 20px;
+  }
+   /* todays work */
+   .imgk{
+    float: right;
+    margin-top: 20px;
+  }
+  .gloves{
+   position: absolute;
+    margin-left: 1100px;
+    margin-top: 180px;
+  }
+  .heady{
+    position: absolute;
+    margin-left: 900px;
+    margin-top: 180px;
+  }
+
+   .tecwat{
+    float: right;
+    margin-left: -800px;
+   }
+   #section_5 .foball{
+    margin-right: 1000px;
+    margin-top: 200px;
+   }
+   #section_5 .gym{
+    margin-top: 190px;
+    margin-left: -580px;
+
+  }
+  #section_5 h1{
+ margin-left: 500px;
+ margin-top: 100px;
+  }
+  #section_6{
+    margin-top: 60px;
+  }
+  #section_6 ul{
+    margin-left: 20px;
+  }
+  #section_6 h1{
+    margin-left: 10px;
+  } 
+  #section_6 ol{
+    margin-left: 70px;
+  }
+  ol i{
+    margin-left: -50px;
+    width: 10px;
+  }
+}
+ 
+   
+@media screen and (width <= 344px){
+  #section_3{
+    width: 100%;
+  }
+  #section_6{
+    width: 100%;
+  }
+  #section_1 i{
+    margin-left: -19px;
+    margin-top: 2px;
+  }
+  .closebt{
+  margin-left: 280px;
+    margin-top: 10px;
+    z-index: 100;
+    position: absolute;
+  }
+  .fit{
+    position: absolute;
+    margin-top: -30px;
+    margin-left: 76px;
+}
+.tt{
+  margin-left: 39px;
+}
+ 
+.tv{
+  margin-left: 39px;
+  margin-top: -20px;
+}
+.trc{
+  margin-left: 39px;
+  margin-top: -20px;
+}
+.imgg{
+  position: absolute;
+  margin-left: 60px;
+  margin-top: 20px;
+}
+  .img2{
+    margin-left: -30px;
+    margin-top: 60px;
+  }
+  .img3{
+    margin-left: 250px;
+    margin-top: -20px;
+    z-index: 10;
+    position: absolute;
+  }
+  .img4{
+    margin-left: 170px;
+    margin-top: 236px;
+    z-index: 10;
+    position: absolute;
+  }
+  #section_3{
+    width: 121%;
+  }
+  #section_6{
+    width: 120%;
+    margin-top: 400px;
+  }
+  .www{
+    margin-left: 50px;
+  }
+  #section_6 ol{
+    margin-left: 70px;
+  }
+  ol i{
+    margin-left: -50px;
+    width: 10px;
+  }
+}
